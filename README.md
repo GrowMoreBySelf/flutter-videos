@@ -11,3 +11,5 @@ Videos for the video-app's Flutter & Dart course, one folder per level. The app 
 | flutter-level-4 | Level 4 · Expert |
 
 `flutter-07.mp4` is lesson 7. The lesson titles and lengths are in the video-app's `assets/courses/courses.json`.
+
+`flutter-07-hands-on.md` is lesson 7's hands-on practice sheet. Learners download it in the app.
